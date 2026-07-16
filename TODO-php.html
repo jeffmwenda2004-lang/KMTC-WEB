@@ -1,0 +1,27 @@
+# PHP Conversion Plan for KMTC Website
+
+## Information Gathered:
+- 5 static HTML files with shared nav/header/footer, inline CSS
+- JS files: script.js, app-form.js, app-events.js
+- Images in root
+- No backend currently
+
+## Plan:
+1. Create **includes/** folder:
+   - header.php (header + nav)
+   - footer.php (footer + scripts)
+2. Rename HTML to PHP: home.php, about.php, etc.
+3. Extract inline CSS to **styles.css**
+4. Update PHP files to include header/footer
+5. Add PHP config.php for site settings
+6. Enhanced Application.php: PHP form handler for email/database
+
+## Dependent Files:
+- New: includes/header.php, includes/footer.php, styles.css, config.php
+- Rename: *.html → *.php
+- Update all 5 pages
+
+## Followup:
+- Test PHP server: XAMPP or `php -S localhost:8000`
+- Form submission test
+
